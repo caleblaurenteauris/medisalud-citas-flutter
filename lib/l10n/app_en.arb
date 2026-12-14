@@ -1,0 +1,757 @@
+{
+  "@@locale": "en",
+  "appTitle": "MediSalud · Medical Appointments",
+  "@appTitle": {
+    "description": "Application title shown in MaterialApp"
+  },
+  "appSubtitle": "Cross-Platform Medical Appointments",
+  "@appSubtitle": {
+    "description": "Subtitle shown in the main AppBar"
+  },
+  "brandBadge": "MediSalud · Digital Clinic Network",
+  "@brandBadge": {
+    "description": "Badge text on the login brand panel"
+  },
+  "brandTagline": "MEDISALUD · MEDICAL APPOINTMENTS",
+  "@brandTagline": {
+    "description": "Uppercase small pill in login header"
+  },
+  "loginHeadline": "Your health,\nscheduled without waiting.",
+  "@loginHeadline": {
+    "description": "Main hero headline on wide login panel"
+  },
+  "loginDescription": "Book in-person consultations or video visits with verified specialists, automatic holiday checks, and SQLite + Firebase backup.",
+  "@loginDescription": {
+    "description": "Description text on wide login panel"
+  },
+  "loginFeatureSpecialties": "8 medical specialties with immediate time slots",
+  "@loginFeatureSpecialties": {
+    "description": "Feature 1 on login brand panel"
+  },
+  "loginFeatureWeather": "Automatic holiday verification & clinic weather",
+  "@loginFeatureWeather": {
+    "description": "Feature 2 on login brand panel"
+  },
+  "loginFeatureSync": "Local SQLite persistence & Firebase cloud sync",
+  "@loginFeatureSync": {
+    "description": "Feature 3 on login brand panel"
+  },
+  "loginPreviewPass": "Digital Pass · MS-4821",
+  "@loginPreviewPass": {
+    "description": "Preview card pass code on login panel"
+  },
+  "loginPreviewBranch": "Cardiology · Miraflores Branch",
+  "@loginPreviewBranch": {
+    "description": "Preview card specialty and branch"
+  },
+  "loginPreviewSubtitle": "In-person visit or secure video consultation",
+  "@loginPreviewSubtitle": {
+    "description": "Preview card subtitle"
+  },
+  "portalTitle": "Patient Portal",
+  "@portalTitle": {
+    "description": "Title inside login card"
+  },
+  "portalSubtitle": "Choose your secure sign-in method",
+  "@portalSubtitle": {
+    "description": "Subtitle inside login card"
+  },
+  "methodEmail": "Email",
+  "@methodEmail": {
+    "description": "Email login tab label"
+  },
+  "methodSms": "SMS",
+  "@methodSms": {
+    "description": "SMS login tab label"
+  },
+  "methodWhatsapp": "WhatsApp",
+  "@methodWhatsapp": {
+    "description": "WhatsApp login tab label"
+  },
+  "emailLabel": "Email address",
+  "@emailLabel": {
+    "description": "Email input label"
+  },
+  "invalidEmailError": "Enter a valid email address.",
+  "@invalidEmailError": {
+    "description": "Validation message for email field"
+  },
+  "passwordLabel": "Password",
+  "@passwordLabel": {
+    "description": "Password input label"
+  },
+  "shortPasswordError": "Use at least 6 characters.",
+  "@shortPasswordError": {
+    "description": "Validation message for login password"
+  },
+  "nameLabel": "Name",
+  "@nameLabel": {
+    "description": "Name input label for WhatsApp login"
+  },
+  "phoneIntlLabel": "Mobile number with country code",
+  "@phoneIntlLabel": {
+    "description": "Phone input label with international prefix"
+  },
+  "otpCode6Label": "6-digit verification code",
+  "@otpCode6Label": {
+    "description": "6-digit OTP code input label"
+  },
+  "smsHint": "Verification code is sent via TextBee through Apps Script.",
+  "@smsHint": {
+    "description": "Hint text below SMS fields"
+  },
+  "whatsappHint": "Verification code is sent automatically from the linked WhatsApp via GREEN-API.",
+  "@whatsappHint": {
+    "description": "Hint text below WhatsApp fields"
+  },
+  "signInBtn": "Sign in",
+  "@signInBtn": {
+    "description": "Primary sign in button"
+  },
+  "noAccountRegisterBtn": "No account yet? Register here",
+  "@noAccountRegisterBtn": {
+    "description": "Button to open registration flow"
+  },
+  "continueGoogleBtn": "Continue with Google",
+  "@continueGoogleBtn": {
+    "description": "Google sign in button"
+  },
+  "verifyCodeBtn": "Verify code",
+  "@verifyCodeBtn": {
+    "description": "Button to verify OTP code"
+  },
+  "sendSmsBtn": "Send SMS",
+  "@sendSmsBtn": {
+    "description": "Button to send SMS code"
+  },
+  "sendWhatsappBtn": "Send code via WhatsApp",
+  "@sendWhatsappBtn": {
+    "description": "Button to send WhatsApp code"
+  },
+  "resendCodeBtn": "Resend code",
+  "@resendCodeBtn": {
+    "description": "Button to resend verification code"
+  },
+  "checkApprovalBtn": "My access was approved · Check now",
+  "@checkApprovalBtn": {
+    "description": "Button to re-check WhatsApp pending access"
+  },
+  "switchMethodBtn": "Switch method / close verification",
+  "@switchMethodBtn": {
+    "description": "Button to reset temporary WhatsApp session"
+  },
+  "noticeUnderstood": "Got it",
+  "@noticeUnderstood": {
+    "description": "Default confirm button for floating notice"
+  },
+  "logoutConfirmTitle": "Sign out?",
+  "@logoutConfirmTitle": {
+    "description": "Title of logout confirmation modal"
+  },
+  "logoutConfirmMessage": "Your session will be securely closed on this device.",
+  "@logoutConfirmMessage": {
+    "description": "Message of logout confirmation modal"
+  },
+  "logoutBtn": "Sign out",
+  "@logoutBtn": {
+    "description": "Sign out action label"
+  },
+  "stayBtn": "Stay",
+  "@stayBtn": {
+    "description": "Cancel sign out action label"
+  },
+  "goodbyeTitle": "See you soon",
+  "@goodbyeTitle": {
+    "description": "Title shown after signing out"
+  },
+  "goodbyeMessage": "Signed out. You can sign in again anytime.",
+  "@goodbyeMessage": {
+    "description": "Message shown after signing out"
+  },
+  "requestReviewTitle": "Request under review",
+  "@requestReviewTitle": {
+    "description": "Dialog title when access is pending"
+  },
+  "accessNoticeTitle": "Access notice",
+  "@accessNoticeTitle": {
+    "description": "Dialog title for general access notice"
+  },
+  "couldNotContinueTitle": "Could not continue",
+  "@couldNotContinueTitle": {
+    "description": "Generic error dialog title"
+  },
+  "requestSubmittedTitle": "Request submitted",
+  "@requestSubmittedTitle": {
+    "description": "Dialog title after completing registration"
+  },
+  "requestSubmittedMessage": "The principal administrator will review your registration. Keep the password you chose to sign in once approved.",
+  "@requestSubmittedMessage": {
+    "description": "Dialog message after completing registration"
+  },
+  "codeSentTitle": "Code sent",
+  "@codeSentTitle": {
+    "description": "Dialog title after sending OTP"
+  },
+  "codeSentMessage": "Check your messages and enter the code to continue.",
+  "@codeSentMessage": {
+    "description": "Dialog message after sending OTP"
+  },
+  "phoneIntlError": "Write the number in international format, for example +51987654321.",
+  "@phoneIntlError": {
+    "description": "Phone format validation error"
+  },
+  "code6DigitsError": "The code must have 6 digits.",
+  "@code6DigitsError": {
+    "description": "6-digit code validation error"
+  },
+  "welcomeSystemTitle": "Welcome to MediSalud",
+  "@welcomeSystemTitle": {
+    "description": "Welcome floating notice title"
+  },
+  "welcomeUserMessage": "Hello, {name}. Your session is ready.",
+  "@welcomeUserMessage": {
+    "description": "Welcome message with user display name",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "welcomeGuestMessage": "Your session is ready. You can continue now.",
+  "@welcomeGuestMessage": {
+    "description": "Welcome message when display name is unavailable"
+  },
+  "regTitle": "Patient registration",
+  "@regTitle": {
+    "description": "AppBar title on registration flow"
+  },
+  "regStepForm": "Form",
+  "@regStepForm": {
+    "description": "Registration step 1 title"
+  },
+  "regStepVerify": "Verification",
+  "@regStepVerify": {
+    "description": "Registration step 2 title"
+  },
+  "regStepPassword": "Password",
+  "@regStepPassword": {
+    "description": "Registration step 3 title"
+  },
+  "regStepDone": "Submitted",
+  "@regStepDone": {
+    "description": "Registration step 4 title"
+  },
+  "regFormInstructions": "Complete the Google Form. We will send an 8-digit verification code to the email address you provide.",
+  "@regFormInstructions": {
+    "description": "Instructions for step 1 of registration"
+  },
+  "regFormEmailLabel": "Form email address",
+  "@regFormEmailLabel": {
+    "description": "Email field label in registration step 1"
+  },
+  "regOpenFormBtn": "Open Google Form",
+  "@regOpenFormBtn": {
+    "description": "Button to launch external registration form"
+  },
+  "regAlreadySentBtn": "I already submitted the form",
+  "@regAlreadySentBtn": {
+    "description": "Button to proceed to code verification"
+  },
+  "regCheckEmailTitle": "Check your email",
+  "@regCheckEmailTitle": {
+    "description": "Notice title when email is invalid in registration"
+  },
+  "regCheckEmailMsg": "Enter the exact same email address you used in the form.",
+  "@regCheckEmailMsg": {
+    "description": "Notice message when email is invalid in registration"
+  },
+  "regVerifyInstructions": "Enter the 8-digit code sent to {email}.",
+  "@regVerifyInstructions": {
+    "description": "Instructions for 8-digit verification code",
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "regCodeLabel": "Verification code",
+  "@regCodeLabel": {
+    "description": "Label for 8-digit verification code field"
+  },
+  "regCode8DigitsError": "Enter all 8 digits.",
+  "@regCode8DigitsError": {
+    "description": "Validation error for 8-digit code"
+  },
+  "regBackToFormBtn": "Back to form",
+  "@regBackToFormBtn": {
+    "description": "Button to go back to step 1"
+  },
+  "regPasswordInstructions": "Code confirmed for {name}. Keep the generated password or create your own.",
+  "@regPasswordInstructions": {
+    "description": "Instructions for password step",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "regConfirmPasswordLabel": "Confirm password",
+  "@regConfirmPasswordLabel": {
+    "description": "Label for confirm password field"
+  },
+  "regPasswordsMismatch": "Passwords do not match.",
+  "@regPasswordsMismatch": {
+    "description": "Validation error when passwords differ"
+  },
+  "regUseGeneratedBtn": "Use generated strong password",
+  "@regUseGeneratedBtn": {
+    "description": "Button to restore generated password"
+  },
+  "regCreateAccountBtn": "Create account & request access",
+  "@regCreateAccountBtn": {
+    "description": "Button to finalize registration"
+  },
+  "regPasswordLenError": "Use at least 8 characters.",
+  "@regPasswordLenError": {
+    "description": "Password minimum length error"
+  },
+  "regPasswordMixError": "Combine letters and numbers.",
+  "@regPasswordMixError": {
+    "description": "Password complexity error"
+  },
+  "regPasswordStrengthLabel": "Password strength: {level}",
+  "@regPasswordStrengthLabel": {
+    "description": "Password strength indicator text",
+    "placeholders": {
+      "level": {
+        "type": "String"
+      }
+    }
+  },
+  "strengthWeak": "Weak",
+  "@strengthWeak": { "description": "Weak password strength" },
+  "strengthMedium": "Medium",
+  "@strengthMedium": { "description": "Medium password strength" },
+  "strengthStrong": "Strong",
+  "regAccountCreatedTitle": "Your account is ready, {firstName}.",
+  "@regAccountCreatedTitle": {
+    "description": "Completion greeting",
+    "placeholders": {
+      "firstName": {
+        "type": "String"
+      }
+    }
+  },
+  "regAccountCreatedDesc": "The principal administrator will review your request. You will be able to sign in once access is approved.",
+  "@regAccountCreatedDesc": {
+    "description": "Completion explanation"
+  },
+  "regEmailLinkSentNote": "We also sent a verification link to your email. Open it before signing in.",
+  "@regEmailLinkSentNote": {
+    "description": "Additional note when email verification link was sent"
+  },
+  "regCopyPasswordTooltip": "Copy password",
+  "@regCopyPasswordTooltip": {
+    "description": "Tooltip for copy password button"
+  },
+  "regPasswordCopiedTitle": "Password copied",
+  "@regPasswordCopiedTitle": {
+    "description": "Notice title after copying password"
+  },
+  "regPasswordCopiedMsg": "Save it in a safe place.",
+  "@regPasswordCopiedMsg": {
+    "description": "Notice message after copying password"
+  },
+  "regBackToLoginBtn": "Back to sign in",
+  "@regBackToLoginBtn": {
+    "description": "Button to return to login screen"
+  },
+  "navHome": "Home",
+  "@navHome": { "description": "Bottom nav Home" },
+  "navDoctors": "Doctors",
+  "@navDoctors": { "description": "Bottom nav Doctors" },
+  "navAppointments": "My Visits",
+  "@navAppointments": { "description": "Bottom nav Appointments" },
+  "navHolidays": "Holidays",
+  "@navHolidays": { "description": "Bottom nav Holidays" },
+  "navMenu": "Menu",
+  "@navMenu": { "description": "Bottom nav Menu" },
+  "syncStatusSyncing": "Syncing...",
+  "@syncStatusSyncing": { "description": "AppBar sync pill while syncing" },
+  "syncStatusPending": "Sync ({count})",
+  "@syncStatusPending": {
+    "description": "AppBar sync pill when records pending",
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "syncStatusUpToDate": "Synced",
+  "@syncStatusUpToDate": { "description": "AppBar sync pill when up to date" },
+  "newAppointmentFab": "New visit",
+  "@newAppointmentFab": { "description": "Floating action button label" },
+  "helloUser": "Hello, {name}",
+  "@helloUser": {
+    "description": "Hero greeting on Home tab",
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "heroEmptySubtitle": "Personal medical hub · Book in seconds",
+  "@heroEmptySubtitle": { "description": "Hero subtitle when no upcoming appointments" },
+  "heroNextAppointment": "Your next visit · {when}",
+  "@heroNextAppointment": {
+    "description": "Hero subtitle when next appointment exists",
+    "placeholders": {
+      "when": { "type": "String" }
+    }
+  },
+  "viewPassBtn": "View pass",
+  "@viewPassBtn": { "description": "Button to open digital pass" },
+  "bookConsultationBtn": "Book visit",
+  "@bookConsultationBtn": { "description": "Button to book consultation" },
+  "relativeToday": "Today",
+  "@relativeToday": { "description": "Relative day label for today" },
+  "relativeTomorrow": "Tomorrow",
+  "@relativeTomorrow": { "description": "Relative day label for tomorrow" },
+  "relativeInDays": "{days, plural, =0{Today} =1{Tomorrow} other{In {days} days}}",
+  "@relativeInDays": {
+    "description": "Pluralized relative days countdown",
+    "placeholders": {
+      "days": { "type": "int" }
+    }
+  },
+  "specialtiesTitle": "Medical specialties",
+  "@specialtiesTitle": { "description": "Section title on Home tab" },
+  "specialtiesSubtitle": "Tap a department to view doctors and schedules",
+  "@specialtiesSubtitle": { "description": "Section subtitle on Home tab" },
+  "seeAllBtn": "See all",
+  "@seeAllBtn": { "description": "Button to see all doctors" },
+  "seeDoctorsArrow": "View doctors →",
+  "@seeDoctorsArrow": { "description": "Link label inside specialty card" },
+  "weatherTitle": "Branch weather & prevention",
+  "@weatherTitle": { "description": "Weather card title" },
+  "weatherSubtitle": "Live data via Open-Meteo REST API",
+  "@weatherSubtitle": { "description": "Weather card subtitle" },
+  "weatherRefreshTooltip": "Refresh weather",
+  "@weatherRefreshTooltip": { "description": "Weather refresh icon tooltip" },
+  "weatherHumidity": "Humidity {percent}",
+  "@weatherHumidity": {
+    "description": "Weather humidity text with formatted percentage",
+    "placeholders": {
+      "percent": { "type": "String" }
+    }
+  },
+  "weatherUpdatedAt": "Updated {time}",
+  "@weatherUpdatedAt": {
+    "description": "Weather timestamp formatted with DateFormat",
+    "placeholders": {
+      "time": { "type": "String" }
+    }
+  },
+  "weatherLoading": "Fetching current weather...",
+  "@weatherLoading": { "description": "Weather loading text" },
+  "weatherError": "Offline: unable to refresh weather for {city}.",
+  "@weatherError": {
+    "description": "Weather error text",
+    "placeholders": {
+      "city": { "type": "String" }
+    }
+  },
+  "weatherCondRain": "Rainy conditions",
+  "weatherCondStorm": "Thunderstorm alert",
+  "weatherCondFog": "Dense fog",
+  "weatherCondCloudy": "Partly cloudy",
+  "weatherCondClear": "Clear sky",
+  "weatherAdviceRain": "Bring an umbrella and consider a video visit if you have respiratory symptoms.",
+  "weatherAdviceStorm": "Use caution when traveling to the branch; arrive 15 minutes early.",
+  "weatherAdviceFog": "High humidity ({percent}). Dress warmly before heading to your visit.",
+  "@weatherAdviceFog": {
+    "placeholders": { "percent": { "type": "String" } }
+  },
+  "weatherAdviceCool": "Cool weather ({temp}°C). Wear a light jacket for your commute.",
+  "@weatherAdviceCool": {
+    "placeholders": { "temp": { "type": "String" } }
+  },
+  "weatherAdviceStable": "Stable weather conditions for arriving on time to your in-person visit.",
+  "weatherAdviceWarm": "Warm temperature ({temp}°C). Stay hydrated before your appointment.",
+  "@weatherAdviceWarm": {
+    "placeholders": { "temp": { "type": "String" } }
+  },
+  "weatherAdviceGreat": "Great weather to attend your in-person appointment.",
+  "kpiTitle": "Clinic account summary",
+  "@kpiTitle": { "description": "KPI section title" },
+  "kpiSubtitle": "Real-time indicators of your bookings",
+  "@kpiSubtitle": { "description": "KPI section subtitle" },
+  "kpiActiveVisits": "Active visits",
+  "kpiCompleted": "Completed",
+  "kpiSpecialists": "Specialists",
+  "kpiPendingSync": "Pending sync",
+  "upcomingTitle": "Upcoming appointments",
+  "upcomingSubtitle": "Tap a card to open your digital pass",
+  "historyBtn": "History",
+  "emptyAgendaTitle": "Your schedule is clear",
+  "emptyAgendaSubtitle": "Pick a specialty above or tap \"New visit\" to book your consultation.",
+  "bookFirstBtn": "Book first visit",
+  "doctorsDirectoryTitle": "Specialists directory",
+  "doctorsLiveSubtitle": "Connected to RandomUser API · SQLite backup",
+  "doctorsCacheSubtitle": "Loaded from local SQLite cache",
+  "reloadDoctorsTooltip": "Reload doctors",
+  "searchDoctorsHint": "Doctor name, specialty or city...",
+  "filterAll": "All",
+  "searchResultsTitle": "Directory results",
+  "noMatchesTitle": "No matches found",
+  "noMatchesSubtitle": "Try clearing your search or choosing another specialty.",
+  "showAllBtn": "Show all",
+  "availableBadge": "Available",
+  "yearsExperience": "{years, plural, =1{1 yr exp.} other{{years} yrs exp.}}",
+  "@yearsExperience": {
+    "description": "Doctor experience years with pluralization",
+    "placeholders": {
+      "years": { "type": "int" }
+    }
+  },
+  "quickSlotsLabel": "Quick slots (1 tap to book):",
+  "baseFeeLabel": "Base fee",
+  "profileBtn": "Profile",
+  "bookBtn": "Book",
+  "doctorContactLabel": "Clinic contact",
+  "slotsTapToBook": "Available slots (tap one to book)",
+  "scheduleConsultPrice": "Book visit · {price}",
+  "@scheduleConsultPrice": {
+    "description": "Button label with localized currency",
+    "placeholders": {
+      "price": { "type": "String" }
+    }
+  },
+  "doctorRatingLabel": "{rating} rating",
+  "@doctorRatingLabel": {
+    "placeholders": { "rating": { "type": "String" } }
+  },
+  "myAppointmentsTitle": "My medical visits",
+  "myAppointmentsSubtitle": "Saved in SQLite and synced with Firebase",
+  "syncBtn": "Sync",
+  "searchApptsHint": "Search by doctor, code MS-XXXX or reason...",
+  "allCountLabel": "All ({count})",
+  "@allCountLabel": {
+    "placeholders": { "count": { "type": "int" } }
+  },
+  "historySectionTitle": "Visit history",
+  "emptyApptsTitle": "No appointments yet",
+  "emptyFilterTitle": "No visits match this filter",
+  "emptyApptsSubtitle": "Book a visit to save it locally in SQLite and sync it to Firebase.",
+  "emptyFilterSubtitle": "Clear the filter to view your full history.",
+  "bookVisitBtn": "Book visit",
+  "cloudTag": "Cloud",
+  "localTag": "Local",
+  "holidayTag": "Holiday",
+  "holidaysScheduleTitle": "Holiday service hours",
+  "holidaysScheduleSubtitle": "See how our branches operate on public holidays",
+  "holidaysUrgencyTitle": "In-person emergency care",
+  "holidaysUrgencyDetail": "Available 24/7 across all main clinic branches.",
+  "holidaysTeleTitle": "Continuous medical teleconsultation",
+  "holidaysTeleDetail": "Scheduled video consultations from 08:00 to 18:00.",
+  "holidaysListTitle": "Peru national holidays ({year})",
+  "@holidaysListTitle": {
+    "placeholders": { "year": { "type": "int" } }
+  },
+  "holidaysLiveSubtitle": "Official calendar via Nager.Date REST API",
+  "holidaysCacheSubtitle": "Calendar from local SQLite cache",
+  "refreshHolidaysTooltip": "Refresh holidays",
+  "emptyHolidaysTitle": "No holidays loaded",
+  "emptyHolidaysSubtitle": "Connect to the internet and tap refresh to query Nager.Date API.",
+  "retryBtn": "Retry",
+  "holidayItemNote": "Special schedule: 24h emergencies & video visits.",
+  "profileCardTitle": "Patient profile",
+  "profileCardSubtitle": "Authenticated and verified portal account",
+  "roleAdmin": "Principal administrator",
+  "rolePatient": "Active patient",
+  "registeredVisitsCount": "{count, plural, =0{No registered visits} =1{1 registered visit} other{{count} registered visits}}",
+  "@registeredVisitsCount": {
+    "description": "Pluralized appointment count in profile",
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "adminRequestsTitle": "Access & requests",
+  "adminRequestsSubtitle": "Approve or deny accounts registered via form or external login",
+  "noPendingRequests": "No pending access requests.",
+  "requestsLoadError": "Could not load requests. Check Firestore rules.",
+  "denyTooltip": "Deny",
+  "allowTooltip": "Approve",
+  "accessApprovedTitle": "Access approved",
+  "accessDeniedTitle": "Access denied",
+  "accessApprovedMsg": "The account can now sign in to the system.",
+  "accessDeniedMsg": "The request has been denied.",
+  "decisionNotSavedTitle": "Decision not saved",
+  "decisionNotSavedMsg": "Try again. If the issue persists, check administrator permissions.",
+  "languageSectionTitle": "Language & regional format",
+  "languageSectionSubtitle": "Switch UI language, dates, numbers, currency & RTL/LTR layout",
+  "languageSystemOption": "Device default",
+  "languagePreviewLabel": "Live locale preview",
+  "clinicPrefsTitle": "Clinic preferences",
+  "clinicPrefsSubtitle": "Choose your default branch for weather and visits",
+  "branchPrefix": "Branch {city}",
+  "@branchPrefix": {
+    "placeholders": { "city": { "type": "String" } }
+  },
+  "monitorTitle": "APIs & Database Monitor",
+  "monitorSubtitle": "Real-time technical status of app integrations",
+  "monitorApi1": "API 1 · Doctors (RandomUser)",
+  "monitorApi2": "API 2 · Branch Weather (Open-Meteo)",
+  "monitorApi3": "API 3 · Peru Holidays (Nager.Date)",
+  "monitorLocalDb": "Local Persistence",
+  "monitorFirestore": "Firebase Firestore",
+  "statusLive": "Live",
+  "statusSqliteCache": "SQLite Cache",
+  "statusOffline": "Offline",
+  "statusSynced": "Synced",
+  "statusPendingCount": "{count, plural, =1{1 pending} other{{count} pending}}",
+  "@statusPendingCount": {
+    "placeholders": { "count": { "type": "int" } }
+  },
+  "statusRulesPending": "Pending / Rules",
+  "syncFirebaseBtn": "Sync Firebase",
+  "refreshApisBtn": "Refresh APIs",
+  "securitySectionTitle": "Session & security",
+  "securitySectionSubtitle": "Safely sign out on this device",
+  "securitySectionDesc": "Your locally saved appointments stay safe in SQLite and backed up in Firebase when synced.",
+  "syncCompleteTitle": "Sync complete",
+  "syncPartialTitle": "Partial sync",
+  "syncSummaryMsg": "SQLite & Firebase up to date. Uploaded: {uploaded} · Downloaded: {downloaded}.",
+  "@syncSummaryMsg": {
+    "placeholders": {
+      "uploaded": { "type": "int" },
+      "downloaded": { "type": "int" }
+    }
+  },
+  "apisUpdatedTitle": "APIs updated",
+  "apisUpdatedMsg": "Specialists, branch weather and holiday calendar have been refreshed.",
+  "loadingSpecialistsTitle": "Loading specialists",
+  "loadingSpecialistsMsg": "Please wait a moment while we fetch the medical directory.",
+  "apptConfirmedTitle": "Visit confirmed · {code}",
+  "@apptConfirmedTitle": {
+    "placeholders": { "code": { "type": "String" } }
+  },
+  "savedDualMsg": "Saved in SQLite and synced with Firebase.",
+  "savedLocalPendingMsg": "Saved locally in SQLite. Pending cloud sync.",
+  "bookTitleNew": "Book consultation",
+  "bookTitleEdit": "Reschedule visit",
+  "step1Title": "Step 1 · Specialist",
+  "changeSpecialistLabel": "Change specialist",
+  "step2Title": "Step 2 · Modality, date & time",
+  "step2Subtitle": "Choose how and when you want to be seen",
+  "selectedDateLabel": "Selected date: {date}",
+  "@selectedDateLabel": {
+    "placeholders": { "date": { "type": "String" } }
+  },
+  "calendarBtn": "Calendar",
+  "datePickerHelp": "Select appointment date",
+  "cancelBtn": "Cancel",
+  "chooseBtn": "Select",
+  "holidayWarningBanner": "National holiday ({name}). In-person care subject to emergency schedule or video visit.",
+  "@holidayWarningBanner": {
+    "placeholders": { "name": { "type": "String" } }
+  },
+  "availableSlotsTitle": "Available time slots",
+  "step3Title": "Step 3 · Patient & clinical reason",
+  "step3Subtitle": "Complete your contact details and coverage",
+  "coverageTypeLabel": "Coverage type",
+  "patientFullNameLabel": "Patient full name",
+  "patientNameError": "Enter the patient name (at least 3 characters).",
+  "patientPhoneLabel": "Contact phone",
+  "patientPhoneError": "Enter a valid contact number.",
+  "quickReasonsLabel": "Common reasons (1 tap)",
+  "reasonLabel": "Reason for visit",
+  "reasonHint": "e.g. Preventive checkup, blood pressure control",
+  "reasonError": "Briefly describe the reason for your visit.",
+  "notesLabel": "Symptoms, allergies or notes (optional)",
+  "estimatedCopayLabel": "Estimated copay ({coverage})",
+  "@estimatedCopayLabel": {
+    "placeholders": { "coverage": { "type": "String" } }
+  },
+  "coverageDiscountBadge": "{discount} off",
+  "@coverageDiscountBadge": {
+    "placeholders": { "discount": { "type": "String" } }
+  },
+  "savingDualBtn": "Saving to SQLite & Firebase...",
+  "saveChangesBtn": "Save changes",
+  "confirmBookingBtn": "Confirm booking",
+  "slotOccupiedTitle": "Slot unavailable",
+  "slotOccupiedMsg": "You already have an active visit with {doctor} on {date} at {slot}. Pick another time.",
+  "@slotOccupiedMsg": {
+    "placeholders": {
+      "doctor": { "type": "String" },
+      "date": { "type": "String" },
+      "slot": { "type": "String" }
+    }
+  },
+  "couldNotSaveTitle": "Could not save",
+  "couldNotSaveMsg": "A problem occurred while saving the visit. Please try again.",
+  "quickReason1": "General checkup",
+  "quickReason2": "Preventive control",
+  "quickReason3": "Pain or discomfort",
+  "quickReason4": "Lab results review",
+  "quickReason5": "Prescription renewal",
+  "detailAppBarTitle": "Medical visit pass",
+  "deleteApptTooltip": "Delete visit",
+  "digitalPassHeader": "Digital pass · {code}",
+  "@digitalPassHeader": {
+    "placeholders": { "code": { "type": "String" } }
+  },
+  "codeCopiedMsg": "Pass code copied to clipboard.",
+  "holidayPillLabel": "Holiday: {name}",
+  "@holidayPillLabel": {
+    "placeholders": { "name": { "type": "String" } }
+  },
+  "clinicalInfoTitle": "Clinical visit information",
+  "clinicalInfoSubtitle": "Details registered for your care",
+  "patientLabel": "Patient",
+  "symptomsNotesLabel": "Symptoms or instructions",
+  "createdLabel": "Booked on",
+  "dualBackupActive": "Dual backup active (SQLite + Firebase)",
+  "pendingFirebaseBackup": "Saved in SQLite · Pending in Firebase",
+  "actionsTitle": "Available actions",
+  "actionsSubtitle": "Manage or update the status of this visit",
+  "rescheduleEditBtn": "Reschedule / Edit",
+  "markCompletedBtn": "Mark completed",
+  "reactivateBtn": "Reactivate visit",
+  "cancelVisitBtn": "Cancel visit",
+  "statusUpdatedTitle": "Status updated",
+  "statusUpdatedCloudMsg": "The visit is now \"{status}\" and synced to Firebase.",
+  "@statusUpdatedCloudMsg": {
+    "placeholders": { "status": { "type": "String" } }
+  },
+  "statusUpdatedLocalMsg": "The visit is now \"{status}\" in SQLite.",
+  "@statusUpdatedLocalMsg": {
+    "placeholders": { "status": { "type": "String" } }
+  },
+  "apptRescheduledTitle": "Visit rescheduled",
+  "deleteConfirmTitle": "Delete visit?",
+  "deleteConfirmMsg": "This appointment will be removed from local SQLite and Firebase Firestore.",
+  "deleteBtn": "Delete",
+  "backBtn": "Back",
+  "deletedLocallyTitle": "Deleted locally",
+  "statusSelectLabel": "{status, select, confirmada{Confirmed} pendiente{Pending} completada{Completed} cancelada{Cancelled} other{Confirmed}}",
+  "@statusSelectLabel": {
+    "description": "Localized appointment status using ICU select",
+    "placeholders": {
+      "status": { "type": "String" }
+    }
+  },
+  "modalitySelectLabel": "{modality, select, presencial{In-person} teleconsulta{Video visit} other{In-person}}",
+  "@modalitySelectLabel": {
+    "placeholders": { "modality": { "type": "String" } }
+  },
+  "modalitySelectSubtitle": "{modality, select, presencial{Care at clinic office} teleconsulta{Secure medical video call} other{Care at clinic office}}",
+  "@modalitySelectSubtitle": {
+    "placeholders": { "modality": { "type": "String" } }
+  },
+  "coverageSelectLabel": "{coverage, select, particular{Self-pay} eps{EPS Insurance} privado{Private Insurance} other{Self-pay}}",
+  "@coverageSelectLabel": {
+    "placeholders": { "coverage": { "type": "String" } }
+  },
+  "specialtySelectLabel": "{specialty, select, cardiologia{Cardiology} medicina_general{General Medicine} pediatria{Pediatrics} dermatologia{Dermatology} neurologia{Neurology} ginecologia{Gynecology} traumatologia{Orthopedics} oftalmologia{Ophthalmology} other{{specialty}}}",
+  "@specialtySelectLabel": {
+    "placeholders": { "specialty": { "type": "String" } }
+  }
+}

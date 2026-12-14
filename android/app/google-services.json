@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "704719020597",
+    "project_id": "ejer9-dashboard",
+    "storage_bucket": "ejer9-dashboard.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:704719020597:android:c85817208c344240f9c77c",
+        "android_client_info": {
+          "package_name": "com.example.ejer9"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "704719020597-5dl7tejpd6s01sgoae80nfp11e3a5q3a.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.ejer9",
+            "certificate_hash": "9dfbde5beb1aa2dcf63805d437b7ed1c7531035e"
+          }
+        },
+        {
+          "client_id": "704719020597-1tmg3tr298b2ej2lj5nvv2hnke67tr1k.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCAwjN54LIDXdyNz4hdOt8E5cDpFGqxpX0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "704719020597-1tmg3tr298b2ej2lj5nvv2hnke67tr1k.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
